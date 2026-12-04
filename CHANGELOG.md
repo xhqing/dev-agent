@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### 变更（新增子项目 herdr-core：由 Atlas 接手持久终端运行时，2026-12-04）
+
+- **为什么改**：用户 2026-12-04 指定把 `herdrdev/herdr-core`（Rust 写的持久终端运行时 `hc`，支持 attach/detach、跨机与 agent 编排）移交 Atlas，作为 dev-agent 名下子项目；本项目 `AGENTS.md` 的子项目清单还没有它，角色与收尾巡检会漏掉该仓库。
+- **改了什么**：`AGENTS.md`「当前子项目清单」追加 herdr-core（`~/Developer/herdr-core`）一行说明，写清用途与接管日期；全局注册表与 xhqing 双语名册由对应负责会话同批补齐，本仓库不改那两处。
+- **回归检查**：① 只在子项目清单末尾追加一条，既有条目一字未动；② 不碰全局规则、worktree 命名、git 纪律与测试约束；③ 版本号不动（纯清单文档改动，不触发 bump / 发版）。
+
 ### 变更（子项目角色口径更新为三级 agentLeader / subLeader / Worker，2026-11-25）
 
 - **为什么改**：用户 2026-11-25 把全团队 Leader / Worker 重定义为三级角色并写进全局 `~/.pi/agent/AGENTS.md`——agentLeader = Agent 项目主工作区 main、subLeader = 子项目主工作区 main、Worker = 任何项目的非 main 分支 worktree。本项目 `AGENTS.md` 还留着 2026-11-07 版「本会话是 Leader、子项目里的活儿交给 Worker」的二级口径，与全局规则冲突：它没说子项目主工作区 main 该由谁负责，按旧文字读会把 subLeader 当成 Worker。
