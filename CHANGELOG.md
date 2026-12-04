@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [Unreleased]
+
+### 变更（恢复 herdr-core 子项目登记，2026-12-04）
+
+- **为什么改**：用户最终确认 `xhqing/herdr-core` 是本团队仓库——今天 09:25 从 `herdrdev/herdr-core` fork 而来，由 Atlas 接手自维持；上一轮把它当第三方产品从清单删掉是误判，本轮恢复。Herdr 手机端 app 仍是第三方产品，继续不登记。
+- **改了什么**：`AGENTS.md`「当前子项目清单」恢复 herdr-core 条目（`~/Developer/herdr-core`、fork 自 `herdrdev/herdr-core`、2026-12-04 由 Atlas 接手）；android-cmux 的注销说明（仓库存档、本地目录保留但不再维护）保持上一轮口径不变。
+- **回归检查**：① 只改一条清单条目，其余项目、三级角色、worktree 命名与 git 纪律一字未动；② 与全局注册表口径一致，只登记自维持 fork，第三方手机端 app 不进名册；③ fork 与已合并的团队说明 PR 不动，版本号不动（文档纠正，不触发 bump / 发版）。
+
 ### 变更（名册纠正：移除 Herdr 手机端 app 与 herdr-core 条目，2026-12-04）
 
 - **为什么改**：用户纠正 2026-12-04 的两次登记——Herdr 手机端 app 与 herdr-core 都是第三方（herdrdev）的产品，不属于本团队项目，不进名册。此前本文件按旧决定加进子项目清单的两条因此失效；回滚历史见下方两条原文记录。
