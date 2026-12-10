@@ -2,7 +2,11 @@
 
 ## [Unreleased]
 
-## [Unreleased]
+### 变更（移除 VSCode 相关子项目：ghostty-launcher / codef / mp4-player，2026-12-10）
+
+- **为什么改**：用户 2026-12-09 决定把 4 个与 VSCode 相关的项目从团队注册表移除——VSCode 已退役，团队不再维护 VSCode 相关工具；本项目名下的 ghostty-launcher（VSCode 状态栏扩展）、codef（全屏打开 VSCode 的 CLI）、mp4-player（VSCode 视频播放扩展）随之下线、不再维护，本机仓库已按用户指示删除，GitHub 仓库保留存档。全局 `~/.pi/agent/docs/agents-registry.md` 的子项目映射已同步改好。
+- **改了什么**：①`AGENTS.md`「目前在手项目」去掉三者、末尾补取消说明；②`AGENTS.md`「当前子项目清单」去掉三条、末尾补同样的取消说明；③双语 README 的「在手项目」段同步（项目数六→三：pi-harness / ghostty / XPilot），中英两版同一轮改齐；④顺手合并 CHANGELOG 里两个重复的 `## [Unreleased]` 标题。历史记录（本文件旧条目、`TODO-archive.md`）保持原样不改。
+- **回归检查**：① 只动名册相关文字，三级角色、worktree 命名、git 纪律、测试防护网等其它小节一字未动；② 与全局注册表口径一致（三者为退役、非改属）；③ 纯文档改动，版本号不动，不触发 bump / 发版。
 
 ### 变更（恢复 herdr-core 子项目登记，2026-12-04）
 
